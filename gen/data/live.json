@@ -1,5 +1,5 @@
 {
- "gamesReviewed": 4680,
+ "gamesReviewed": 4942,
  "stars": 15,
  "publicRepos": 24,
  "wtpStars": 6,
@@ -38,7 +38,7 @@
   }
  ],
  "contributions": {
-  "total": 326,
+  "total": 327,
   "days": [
    [
     "2025-11-30",
@@ -1499,9 +1499,17 @@
    [
     "2026-11-29",
     1
+   ],
+   [
+    "2026-11-30",
+    1
+   ],
+   [
+    "2026-12-01",
+    0
    ]
   ]
  },
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "seasonRepos": 5
 }
